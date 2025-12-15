@@ -1,0 +1,355 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Macasandig",
+        "value": 2546,
+        "cases": 2546
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.6,
+              8.5
+            ],
+            [
+              124.65,
+              8.5
+            ],
+            [
+              124.65,
+              8.45
+            ],
+            [
+              124.6,
+              8.45
+            ],
+            [
+              124.6,
+              8.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Carmen",
+        "value": 0,
+        "cases": 0
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.65,
+              8.5
+            ],
+            [
+              124.7,
+              8.5
+            ],
+            [
+              124.7,
+              8.45
+            ],
+            [
+              124.65,
+              8.45
+            ],
+            [
+              124.65,
+              8.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lapasan",
+        "value": 2546,
+        "cases": 2546
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.6,
+              8.45
+            ],
+            [
+              124.65,
+              8.45
+            ],
+            [
+              124.65,
+              8.4
+            ],
+            [
+              124.6,
+              8.4
+            ],
+            [
+              124.6,
+              8.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bulua",
+        "value": 2546,
+        "cases": 2546
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.65,
+              8.45
+            ],
+            [
+              124.7,
+              8.45
+            ],
+            [
+              124.7,
+              8.4
+            ],
+            [
+              124.65,
+              8.4
+            ],
+            [
+              124.65,
+              8.45
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kauswagan",
+        "value": 2546,
+        "cases": 2546
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.6,
+              8.4
+            ],
+            [
+              124.65,
+              8.4
+            ],
+            [
+              124.65,
+              8.35
+            ],
+            [
+              124.6,
+              8.35
+            ],
+            [
+              124.6,
+              8.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gusa",
+        "value": 2546,
+        "cases": 2546
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.65,
+              8.4
+            ],
+            [
+              124.7,
+              8.4
+            ],
+            [
+              124.7,
+              8.35
+            ],
+            [
+              124.65,
+              8.35
+            ],
+            [
+              124.65,
+              8.4
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cugman",
+        "value": 2546,
+        "cases": 2546
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.6,
+              8.55
+            ],
+            [
+              124.65,
+              8.55
+            ],
+            [
+              124.65,
+              8.5
+            ],
+            [
+              124.6,
+              8.5
+            ],
+            [
+              124.6,
+              8.55
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Balulang",
+        "value": 2546,
+        "cases": 2546
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.65,
+              8.55
+            ],
+            [
+              124.7,
+              8.55
+            ],
+            [
+              124.7,
+              8.5
+            ],
+            [
+              124.65,
+              8.5
+            ],
+            [
+              124.65,
+              8.55
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Iponan",
+        "value": 2546,
+        "cases": 2546
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.55,
+              8.5
+            ],
+            [
+              124.6,
+              8.5
+            ],
+            [
+              124.6,
+              8.45
+            ],
+            [
+              124.55,
+              8.45
+            ],
+            [
+              124.55,
+              8.5
+            ]
+          ]
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Patag",
+        "value": 2546,
+        "cases": 2546
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              124.55,
+              8.45
+            ],
+            [
+              124.6,
+              8.45
+            ],
+            [
+              124.6,
+              8.4
+            ],
+            [
+              124.55,
+              8.4
+            ],
+            [
+              124.55,
+              8.45
+            ]
+          ]
+        ]
+      }
+    }
+  ]
+}

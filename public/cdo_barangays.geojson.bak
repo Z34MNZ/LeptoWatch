@@ -1,0 +1,115 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Macasandig",
+        "value": 85
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.60, 8.50], [124.65, 8.50], [124.65, 8.45], [124.60, 8.45], [124.60, 8.50]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Carmen",
+        "value": 72
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.65, 8.50], [124.70, 8.50], [124.70, 8.45], [124.65, 8.45], [124.65, 8.50]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Lapasan",
+        "value": 68
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.60, 8.45], [124.65, 8.45], [124.65, 8.40], [124.60, 8.40], [124.60, 8.45]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Bulua",
+        "value": 62
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.65, 8.45], [124.70, 8.45], [124.70, 8.40], [124.65, 8.40], [124.65, 8.45]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Kauswagan",
+        "value": 55
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.60, 8.40], [124.65, 8.40], [124.65, 8.35], [124.60, 8.35], [124.60, 8.40]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Gusa",
+        "value": 48
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.65, 8.40], [124.70, 8.40], [124.70, 8.35], [124.65, 8.35], [124.65, 8.40]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Cugman",
+        "value": 45
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.60, 8.55], [124.65, 8.55], [124.65, 8.50], [124.60, 8.50], [124.60, 8.55]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Balulang",
+        "value": 38
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.65, 8.55], [124.70, 8.55], [124.70, 8.50], [124.65, 8.50], [124.65, 8.55]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Iponan",
+        "value": 32
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.55, 8.50], [124.60, 8.50], [124.60, 8.45], [124.55, 8.45], [124.55, 8.50]]]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "Patag",
+        "value": 28
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[124.55, 8.45], [124.60, 8.45], [124.60, 8.40], [124.55, 8.40], [124.55, 8.45]]]
+      }
+    }
+  ]
+}
